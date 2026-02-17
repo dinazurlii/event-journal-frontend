@@ -45,6 +45,13 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "6f1baf96-107b-4137-a3d2-6ebd4cd913e2"
+      }
+    },
+    "owner": "dinazurli"
   }
 }
